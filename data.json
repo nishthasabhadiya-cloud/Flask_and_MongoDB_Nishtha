@@ -1,0 +1,21 @@
+[
+    {
+        "id": 1,
+        "name": "Rahul",
+        "age": 22,
+        "city": "Surat"
+    },
+    {
+        "id": 2,
+        "name": "Priya",
+        "age": 21,
+        "city": "vapi"
+
+    },
+    {
+        "id": 3,
+        "name":"Meet",
+        "age":21,
+        "city":"Surat"
+    }
+]
